@@ -1,5 +1,5 @@
 # Multi-Agent Research Assistant
-
+I'm Anvit Devadiga, an AI engineer. I build and test AI systems, and what I care about most is whether they hold up in practice: measuring how they behave, catching what breaks, and fixing it. I work mostly in *Python*, *PostgreSQL* and *TypeScript*, and I'm an open-source contributor to projects across the AI ecosystem. Everything I've built is in my pinned repositories, so please read the code and judge it for yourself. If you'd like to work together, talk about a project, or audit any of my work, email me at [contact.anvit@icloud.com](mailto:contact.anvit@icloud.com).
 A 100% headless, LangGraph-driven multi-agent research pipeline that crawls the web, aggregates sources, synthesizes data, identifies contradictions, and delivers consumer-friendly reports.
 
 ## Architecture

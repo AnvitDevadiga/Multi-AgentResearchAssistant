@@ -4,6 +4,13 @@ A 100% headless, LangGraph-driven multi-agent research pipeline that crawls the 
 
 I'm Anvit Devadiga, an AI engineer. I build and test AI systems, and what I care about most is whether they hold up in practice: measuring how they behave, catching what breaks, and fixing it. I work mostly in $\color{#D4AF37}{\textsf{\textbf{\textit{Python}}}}$, $\color{#D4AF37}{\textsf{\textbf{\textit{PostgreSQL}}}}$ and $\color{#D4AF37}{\textsf{\textbf{\textit{TypeScript}}}}$, and I'm an open-source contributor to projects across the AI ecosystem. Everything I've built is in my pinned repositories, so please read the code and judge it for yourself. If you'd like to work together, talk about a project, or audit any of my work, email me at [contact.anvit@icloud.com](mailto:contact.anvit@icloud.com).
 
+### Hi, I'm Anvit Devadiga
+
+I'm an AI engineer, and the question I care about most is simple: does it actually work? I build and test AI systems, measure how they behave, catch what breaks, and fix it.
+I mostly write Python, PostgreSQL, and TypeScript, and I contribute to open-source projects across the AI ecosystem.
+Everything I've built is pinned below. Have a look, poke at it, and tell me what you think.
+Want to collaborate, talk through a project, or audit my work? Email me at [contact.anvit@icloud.com](mailto:contact.anvit@icloud.com).
+
 ## Architecture
 
 The backend is built with FastAPI and orchestrated by LangGraph, utilizing the powerful reasoning capabilities of **Google Gemini 1.5 Flash**.

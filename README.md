@@ -11,6 +11,16 @@ I mostly write Python, PostgreSQL, and TypeScript, and I contribute to open-sour
 Everything I've built is pinned below. Have a look, poke at it, and tell me what you think.
 Want to collaborate, talk through a project, or audit my work? Email me at [contact.anvit@icloud.com](mailto:contact.anvit@icloud.com).
 
+### Hi, I'm Anvit Devadiga
+
+I'm an AI engineer, and the question I care about most is simple: does it actually work? I build and test AI systems, measure how they behave, catch what breaks, and fix it.
+
+I mostly write Python, PostgreSQL, and TypeScript, and I contribute to open-source projects across the AI ecosystem.
+
+Everything I've built is pinned below. Have a look, poke at it, and tell me what you think.
+
+Want to collaborate, talk through a project, or audit my work? Email me at [contact.anvit@icloud.com](mailto:contact.anvit@icloud.com).
+
 ## Architecture
 
 The backend is built with FastAPI and orchestrated by LangGraph, utilizing the powerful reasoning capabilities of **Google Gemini 1.5 Flash**.
